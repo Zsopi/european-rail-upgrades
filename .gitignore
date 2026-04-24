@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Built artifacts - these are regeneratable from the scripts
+# but we keep them in the repo so the blog post renders on GitHub.
+# Uncomment the lines below if you prefer not to track built files.
+# rankings.xlsx
+# plot_*.png
